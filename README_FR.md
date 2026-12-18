@@ -13,11 +13,9 @@
 
 **Un moteur de visual novel basé sur le web, attrayant visuellement, riche en fonctionnalités et facile à développer**
 
-# WebGAL propose un éditeur visuel
+# Création de scénarios par agent
 
-**Qui a besoin de savoir coder pour créer un visual novel ? Découvrez [l'éditeur graphique WebGAL](https://github.com/OpenWebGAL/WebGAL_Terre/)**
-
-Vidéo de démonstration : https://www.bilibili.com/video/BV1jS4y1i7Wz/
+Demandez à un agent de modifier directement les scripts et les ressources du jeu. Ce flux ne nécessite pas d'éditeur graphique.
 
 ## Expérience en ligne
 
@@ -29,19 +27,17 @@ Un jeu complet :
 
 [Présentation officielle des jeux WebGAL](https://www.openwebgal.com/games/)
 
-### Créer des jeux avec WebGAL
+### Créer des jeux avec un agent
 
-[Documentation de développement WebGAL](https://docs.openwebgal.com/)
-
-[Télécharger l'éditeur graphique WebGAL](https://github.com/OpenWebGAL/WebGAL_Terre/releases)
+L'agent modifie `packages/webgal/public/game/`, notamment `config.txt`, les scènes et les ressources, puis exécute `npm run validate` pour vérifier les scripts et les références aux ressources. Consultez le [guide de création par agent](docs/zh-CN/agent-workflow.md) pour les étapes complètes.
 
 ## Avantages et fonctionnalités de WebGAL
 
-Écrivez une fois, exécutez partout, aucune expérience en développement web requise, apprenez toutes les syntaxes en 3 minutes, commencez à créer votre propre visual novel dès que l'inspiration vous frappe !
+Écrivez une fois, exécutez partout. Un agent transforme l'histoire en contenu de jeu au format WebGAL et le valide.
 
-### Interface visuellement attrayante
+### Outils de script
 
-Interface utilisateur graphique belle et élégante avec des effets d'interaction, le tout pour une meilleure expérience utilisateur.
+WebGAL fournit un moteur de scripts complet et un outil de validation.
 
 ### Riche en fonctionnalités
 
@@ -49,7 +45,7 @@ Prend en charge presque toutes les fonctionnalités des moteurs de visual novel 
 
 ### Facile à développer
 
-Que vous utilisiez les scripts WebGAL ou l'éditeur visuel pour le développement, tout est simple et naturel.
+Les jeux WebGAL sont constitués de scripts et de ressources qu'un agent peut créer et modifier directement.
 
 ### Participer au développement de WebGAL
 

@@ -1,0 +1,17 @@
+{
+  "name": "webgal-validator",
+  "version": "1.0.0",
+  "description": "Static validator for WebGAL game scripts and assets",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "webgal-validate": "./cli.mjs"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MPL-2.0"
+}

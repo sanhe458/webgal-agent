@@ -8,6 +8,8 @@
     "build": "yarn parser:build && yarn webgal:build",
     "build-ci": "yarn parser:build-ci && yarn webgal:build",
     "dev": "yarn parser:build && yarn webgal:dev",
+    "validate": "node packages/validator/cli.mjs",
+    "validator:test": "node --test packages/validator/test/*.test.mjs",
     "webgal:dev": "cd packages/webgal && yarn dev",
     "webgal:build": "cd packages/webgal && yarn build",
     "parser:test": "cd packages/parser && yarn test",

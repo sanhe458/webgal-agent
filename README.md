@@ -12,9 +12,9 @@
 
 **界面美观、功能强大、易于开发的全新网页端视觉小说引擎**
 
-# WebGAL 提供可视化编辑器
+# 使用 Agent 制作游戏
 
-**创作视觉小说，何须会编程？欢迎体验 [WebGAL 图形化编辑器](https://github.com/OpenWebGAL/WebGAL_Terre/)**
+让 Agent 直接编辑剧本与游戏资源，即可创作 WebGAL 游戏。无需经过图形化游戏制作流程。
 
 ## 在线体验
 
@@ -28,21 +28,19 @@ https://demo.openwebgal.com
 
 [Elf of Era Idols Project](https://store.steampowered.com/app/2414730/Elf_of_Era_Idols_Project/) (通过 Steam 获取)
 
-## 使用 WebGAL 制作游戏
+## Agent 剧本创作
 
-[WebGAL 开发文档](https://docs.openwebgal.com/)
+Agent 在 `packages/webgal/public/game/` 中编辑 `config.txt`、`scene/` 下的剧本与资源，然后运行 `npm run validate` 检查脚本和资源引用。
 
-[下载 WebGAL 图形化编辑器](https://github.com/OpenWebGAL/WebGAL_Terre/releases)
-
-你也可以使用源代码或 [WebGAL 调试工具](https://github.com/OpenWebGAL/WebGAL/releases) 制作游戏，并使用 [WebGAL Script VS Code 插件](https://marketplace.visualstudio.com/items?itemName=c6h5-no2.webgal-script-basics) 来启用语法高亮
+完整流程见[中文 Agent 创作指南](docs/zh-CN/agent-workflow.md)。
 
 ## WebGAL 优势与特色
 
-一次编写，处处运行，无需网页开发基础，3 分钟即可学会所有的语法，只要你有灵感，就可以立刻开始开始创作你自己的视觉小说！
+一次编写，处处运行。把故事交给 Agent，由 Agent 按 WebGAL 剧本格式生成和验证游戏内容。
 
-### 界面美观
+### 剧本工具链
 
-美观优雅的图形用户界面与交互效果，一切都是为了更好的用户体验。
+WebGAL 提供完整的剧本运行时和脚本验证工具。
 
 ### 功能强大
 
@@ -50,7 +48,7 @@ https://demo.openwebgal.com
 
 ### 易于开发
 
-无论是使用 WebGAL 脚本还是使用可视化编辑器进行开发，一切都是那么简单自然。
+WebGAL 游戏内容由剧本和资源组成，便于 Agent 创建和修改。
 
 ### 参与 WebGAL 的开发工作
 
@@ -66,8 +64,6 @@ WebGAL 是一款开源软件，因此你可以免费在 MPL-2.0 开源协议的�
 
 ## WebGAL 相关项目
 
-- [WebGAL Craft](https://github.com/A-kirami/webgal-craft): 面向 WebGAL 创作者的跨平台视觉小说工作室。
-- [Webgal_transformEditor](https://github.com/KonshinHaoshin/Webgal_transformEditor): 用于可视化编辑 `setTransform` 与 `changeFigure` 的运镜脚本工具。
 - [webgal-language-tools](https://github.com/xiaoxustudio/webgal-language-tools): 基于 Volar.js 的 WebGAL 语言工具链，提供 LSP、VS Code 扩展和 Monaco 支持。
 - [webgal-tool-l2dw](https://github.com/LostWaym/webgal-tool-l2dw): 面向 WebGAL 的 Live2D 工具，可调整模型与动作并导出相关指令。
 - [webgal-mygo](https://github.com/boomwwww/webgal-mygo): 面向 MyGO 项目的 WebGAL 专版引擎维护分支。

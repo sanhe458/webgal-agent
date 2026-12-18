@@ -12,11 +12,9 @@
 
 **시각적으로 매력적이며, 기능이 풍부하고, 쉽게 개발할 수 있는 새로운 웹 기반 비주얼 노벨 엔진**
 
-# WebGAL 시각화 에디터 제공
+# Agent 스크립트 제작
 
-**비주얼 노벨 제작, 꼭 프로그래밍을 알아야 할까요? [WebGAL 그래픽 에디터](https://github.com/OpenWebGAL/WebGAL_Terre/)를 체험해 보세요!**
-
-데모 비디오: https://www.bilibili.com/video/BV1jS4y1i7Wz/
+Agent가 시나리오와 게임 리소스를 직접 편집해 WebGAL 게임을 만들 수 있습니다. 그래픽 게임 제작 도구는 필요하지 않습니다.
 
 ## 온라인 체험
 
@@ -28,19 +26,17 @@ https://demo.openwebgal.com
 
 [WebGAL 공식 게임 소개 페이지](https://www.openwebgal.com/games/)
 
-### WebGAL로 게임 만들기
+### Agent로 게임 만들기
 
-[WebGAL 개발 문서](https://docs.openwebgal.com/)
-
-[WebGAL 그래픽 에디터 다운로드](https://github.com/OpenWebGAL/WebGAL_Terre/releases)
+Agent는 `packages/webgal/public/game/`의 `config.txt`, 시나리오, 리소스를 편집한 다음 `npm run validate`로 스크립트와 리소스 참조를 확인합니다. 자세한 내용은 [Agent 제작 가이드](docs/zh-CN/agent-workflow.md)를 참고하세요.
 
 ## WebGAL의 장점 및 특징
 
-한 번 작성하면 어디서든 실행할 수 있으며, 웹 개발 배경이 필요 없으며, 모든 구문을 3분 만에 배울 수 있고, 영감이 떠오르자마자 자신만의 비주얼 노벨을 만들기 시작할 수 있습니다!
+한 번 작성하면 어디서든 실행할 수 있습니다. Agent가 WebGAL 스크립트 형식으로 게임 콘텐츠를 만들고 검증합니다.
 
-### 시각적으로 매력적인 인터페이스
+### 스크립트 도구
 
-아름답고 우아한 그래픽 사용자 인터페이스와 상호작용 효과, 모두가 더 나은 사용자 경험을 위한 것입니다.
+WebGAL은 완전한 스크립트 런타임과 검증 도구를 제공합니다.
 
 ### 특징이 풍부함
 
@@ -48,7 +44,7 @@ https://demo.openwebgal.com
 
 ### 개발하기 쉬움
 
-WebGAL 스크립트를 사용하든 비주얼 에디터를 사용하든 개발은 모두 간단하고 자연스럽습니다.
+WebGAL 스크립트와 리소스로 게임을 구성하므로 Agent가 직접 만들고 수정할 수 있습니다.
 
 ### WebGAL 개발에 참여하기
 

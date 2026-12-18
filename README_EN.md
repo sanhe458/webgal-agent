@@ -12,11 +12,9 @@
 
 **A visually appealing, feature-rich, and easy-to-develop new web-based visual novel engine**
 
-# WebGAL Provides Visual Editor
+# Agent Script Authoring
 
-**Who needs to code to create visual novels? Welcome to experience [WebGAL Visual Editor](https://github.com/OpenWebGAL/WebGAL_Terre/)**
-
-Demo video: https://www.bilibili.com/video/BV1jS4y1i7Wz/
+Ask an agent to create or edit the game scripts and assets directly. This workflow does not require a graphical game editor.
 
 ## Online Experience
 
@@ -28,19 +26,19 @@ A complete game:
 
 [WebGAL games showcase](https://www.openwebgal.com/games/)
 
-### Creating Games with WebGAL
+### Creating Games with an Agent
 
-[WebGAL Development Documentation](https://docs.openwebgal.com/en)
+The agent edits `packages/webgal/public/game/`, including `config.txt`, scene scripts, and assets, then runs `npm run validate` to check scripts and resource references.
 
-[Download WebGAL Graphical Editor](https://github.com/OpenWebGAL/WebGAL_Terre/releases)
+See the [Agent authoring guide](docs/zh-CN/agent-workflow.md) for the complete workflow.
 
 ## WebGAL Advantages and Features
 
-Write once, run everywhere, no web development background needed, learn all syntax in 3 minutes, start creating your own visual novel as soon as inspiration strikes!
+Write once, run everywhere. Give the story to an agent, which creates and validates game content in WebGAL script format.
 
-### Visually Appealing Interface
+### Script Tooling
 
-Beautiful and elegant graphical user interface and interaction effects, all for a better user experience.
+WebGAL provides a complete script runtime and script validation tool.
 
 ### Feature-Rich
 
@@ -48,7 +46,7 @@ Supports almost all features of mainstream visual novel engines, plus you can us
 
 ### Easy to Develop
 
-Whether using WebGAL scripts or the visual editor for development, everything is simple and natural.
+WebGAL games are made from scripts and assets, which agents can create and edit directly.
 
 ### Participate in WebGAL Development
 
@@ -64,8 +62,6 @@ Even so, your sponsorship can provide motivation for the developers to move forw
 
 ## Related Projects
 
-- [WebGAL Craft](https://github.com/A-kirami/webgal-craft): A cross-platform visual novel studio for WebGAL creators.
-- [Webgal_transformEditor](https://github.com/KonshinHaoshin/Webgal_transformEditor): A visual editor for `setTransform` and `changeFigure` scene scripting.
 - [webgal-language-tools](https://github.com/xiaoxustudio/webgal-language-tools): Volar.js-based language tools for WebGAL, with LSP, VS Code extension, and Monaco support.
 - [webgal-tool-l2dw](https://github.com/LostWaym/webgal-tool-l2dw): A Live2D utility for WebGAL to adjust models and motions and export related commands.
 - [webgal-mygo](https://github.com/boomwwww/webgal-mygo): A MyGO-specific maintenance fork of the WebGAL engine.

@@ -12,11 +12,9 @@
 
 **WebGALは、Webベースのビジュアルノベルエンジンです。魅力的な機能が豊富で、ビジュアルノベルゲームの開発が簡単にできます。**
 
-# WebGAL はビジュアルエディターを提供します
+# Agent によるシナリオ制作
 
-**ビジュアルノベルを作るのにプログラミングは必要ですか？ [WebGAL グラフィカルエディター](https://github.com/OpenWebGAL/WebGAL_Terre/) を体験してください**
-
-デモビデオ: https://youtu.be/S7xxVe9MGXk
+Agent にシナリオとゲーム素材を直接作成・編集させることで、WebGAL ゲームを制作できます。グラフィカルな制作ツールは必要ありません。
 
 ## ゲーム紹介
 
@@ -28,18 +26,15 @@ https://webgal-jp-demo.onrender.com/
 
 [WebGAL公式ゲーム紹介ページ](https://www.openwebgal.com/games/)
 
-### WebGALでゲームを作成
+### Agent でゲームを作成
 
-[WebGAL 開発ドキュメント](https://docs.openwebgal.com/ja)
-※日本語の開発ドキュメントは準備中です
+Agent は `packages/webgal/public/game/` の `config.txt`、シナリオ、素材を編集し、`npm run validate` でスクリプトと素材参照を検証します。
 
-[WebGAL Webエディターのダウンロードはこちら](https://github.com/OpenWebGAL/WebGAL_Terre/releases)
+完全な手順は[Agent 制作ガイド](docs/zh-CN/agent-workflow.md)をご覧ください。
 
 ## WebGALの魅力と機能
 
-WebGALは、プログラミング知識が不要で、簡単にビジュアルノベルゲームを作ることができます。
-<br>作成したゲームをウェブサイトに公開すると、プレイヤーは、パソコンやスマホからいつでもどこでもゲームをプレイすることができます。
-<br>ウェブサイトだけではなく、Windowsで実行できるファイルとして出力することも可能です。
+WebGAL のゲームはシナリオと素材で構成されており、Agent が直接作成・編集できます。完成したゲームはウェブサイトで公開でき、プレイヤーはパソコンやスマートフォンからプレイできます。
 
 主流のビジュアルノベルエンジンのほぼすべての機能をサポートしており、アニメーションや特殊効果を使用して、ゲームのエフェクトをカスタマイズすることも可能です。
 
@@ -57,8 +52,6 @@ WebGAL はオープンソース ソフトウェアであるため、MPL-2.0 オ�
 
 ## WebGAL 関連プロジェクト
 
-- [WebGAL Craft](https://github.com/A-kirami/webgal-craft): WebGAL クリエイター向けのクロスプラットフォームなビジュアルノベルスタジオです。
-- [Webgal_transformEditor](https://github.com/KonshinHaoshin/Webgal_transformEditor): `setTransform` と `changeFigure` を視覚的に編集できるツールです。
 - [webgal-language-tools](https://github.com/xiaoxustudio/webgal-language-tools): Volar.js ベースの WebGAL 言語ツール群で、LSP、VS Code 拡張、Monaco に対応しています。
 - [webgal-tool-l2dw](https://github.com/LostWaym/webgal-tool-l2dw): Live2D モデルやモーションを調整し、WebGAL 向け命令を出力できるツールです。
 - [webgal-mygo](https://github.com/boomwwww/webgal-mygo): MyGO 向けに保守されている WebGAL 専用エンジンのフォークです。
